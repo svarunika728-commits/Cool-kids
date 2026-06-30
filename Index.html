@@ -1,0 +1,512 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Little Blossoms Kindergarten | Ramamurthy Nagar</title>
+
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+
+body{
+background:#f9fcff;
+color:#333;
+line-height:1.6;
+}
+
+
+header{
+background:linear-gradient(135deg,#ff9800,#ff4081,#42a5f5);
+color:#fff;
+padding:18px;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 3px 8px rgba(0,0,0,.2);
+}
+
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:1200px;
+margin:auto;
+}
+
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+
+nav a{
+text-decoration:none;
+color:#fff;
+font-weight:600;
+}
+
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1516627145497-ae6968895b75?auto=format&fit=crop&w=1600&q=80") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+
+.hero-content{
+background:rgba(0,0,0,.45);
+padding:40px;
+border-radius:20px;
+max-width:700px;
+color:white;
+}
+
+
+.hero h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+
+.cta{
+background:#4CAF50;
+color:white;
+padding:16px 32px;
+text-decoration:none;
+border-radius:40px;
+font-size:20px;
+font-weight:bold;
+display:inline-block;
+transition:.3s;
+}
+
+
+.cta:hover{
+background:#388E3C;
+}
+
+
+section{
+padding:70px 8%;
+}
+
+
+.section-title{
+text-align:center;
+font-size:36px;
+margin-bottom:40px;
+color:#ff4081;
+}
+
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 6px 15px rgba(0,0,0,.1);
+text-align:center;
+transition:.3s;
+}
+
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+}
+
+
+.transport{
+background:#fff8e1;
+text-align:center;
+}
+
+
+.review{
+background:#fff;
+padding:20px;
+border-left:6px solid #ff9800;
+border-radius:10px;
+box-shadow:0 5px 12px rgba(0,0,0,.1);
+}
+
+
+iframe{
+width:100%;
+height:350px;
+border:none;
+border-radius:15px;
+}
+
+
+form{
+max-width:700px;
+margin:auto;
+}
+
+
+input,
+textarea{
+width:100%;
+padding:15px;
+margin-bottom:18px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:16px;
+}
+
+
+button{
+background:#ff4081;
+color:white;
+padding:15px 30px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:18px;
+}
+
+
+button:hover{
+background:#e91e63;
+}
+
+
+footer{
+background:#ff9800;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+
+.call-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#4CAF50;
+color:white;
+padding:18px 24px;
+border-radius:40px;
+text-decoration:none;
+font-weight:bold;
+font-size:18px;
+box-shadow:0 5px 12px rgba(0,0,0,.3);
+}
+
+
+@media(max-width:768px){
+
+
+nav{
+flex-direction:column;
+}
+
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+margin-top:10px;
+}
+
+
+.hero h1{
+font-size:34px;
+}
+
+
+.hero p{
+font-size:17px;
+}
+
+
+}
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<header>
+
+
+<nav>
+
+
+<div class="logo">🌈 Little Blossoms Kindergarten</div>
+
+
+<ul>
+<li><a href="#highlights">Highlights</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#transport">Transport</a></li>
+<li><a href="#location">Location</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+
+</nav>
+
+
+</header>
+
+
+<section class="hero">
+
+
+<div class="hero-content">
+
+
+<h1>Learning, Playing & Growing Together</h1>
+
+
+<p>A joyful kindergarten near Ramamurthy Nagar, close to Narayana College, where every child learns through fun, creativity and care.</p>
+
+
+<a href="tel:+919876543210" class="cta">
+📞 Call Now: +91 98765 43210
+</a>
+
+
+</div>
+
+
+</section>
+
+
+<section id="highlights">
+
+
+<h2 class="section-title">⭐ Highlights</h2>
+
+
+<div class="grid">
+
+
+<div class="card">
+🎨
+<h3>Creative Learning</h3>
+<p>Interactive learning with art, music, dance and storytelling.</p>
+</div>
+
+
+<div class="card">
+🛝
+<h3>Indoor & Outdoor Play</h3>
+<p>Safe playground and engaging activity zones.</p>
+</div>
+
+
+<div class="card">
+👩‍🏫
+<h3>Experienced Teachers</h3>
+<p>Friendly and qualified educators focused on every child.</p>
+</div>
+
+
+<div class="card">
+🛡️
+<h3>Safe Environment</h3>
+<p>CCTV surveillance, hygienic classrooms and secure campus.</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+<section id="gallery">
+
+
+<h2 class="section-title">📸 Photo Gallery</h2>
+
+
+<div class="grid gallery">
+
+
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80">
+
+
+<img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=700&q=80">
+
+
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80">
+
+
+<img src="https://images.unsplash.com/photo-1516627145497-ae6968895b75?auto=format&fit=crop&w=700&q=80">
+
+
+</div>
+
+
+</section>
+
+
+<section id="transport" class="transport">
+
+
+<h2 class="section-title">🚌 Transport Facility</h2>
+
+
+<p>
+Safe school transport is available across Ramamurthy Nagar, KR Puram, Kalkere, TC Palya and nearby areas with trained staff and GPS-enabled vehicles.
+</p>
+
+
+</section>
+
+
+<section id="location">
+
+
+<h2 class="section-title">📍 Find Us</h2>
+
+
+<iframe src="https://www.google.com/maps?q=Ramamurthy+Nagar+Bangalore&output=embed"></iframe>
+
+
+</section>
+
+
+<section id="reviews">
+
+
+<h2 class="section-title">❤️ Parent Reviews</h2>
+
+
+<div class="grid">
+
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>"Excellent teachers, caring staff and wonderful learning activities."</p>
+<b>— Priya</b>
+</div>
+
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>"My son enjoys coming here every day. Highly recommended."</p>
+<b>— Rahul</b>
+</div>
+
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>"Safe environment with fun learning and excellent transport."</p>
+<b>— Sneha</b>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+<section id="contact">
+
+
+<h2 class="section-title">📩 Contact Us</h2>
+
+
+<form>
+
+
+<input type="text" placeholder="Parent Name" required>
+
+
+<input type="email" placeholder="Email Address" required>
+
+
+<input type="tel" placeholder="Phone Number" required>
+
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+
+<button type="submit">Send Enquiry</button>
+
+
+</form>
+
+
+</section>
+
+
+<footer>
+
+
+<h3>🌈 Little Blossoms Kindergarten</h3>
+
+
+<p>Near Ramamurthy Nagar, Close to Narayana College, Bengaluru</p>
+
+
+<p>📞 +91 98765 43210</p>
+
+
+<p>Email: info@littleblossoms.com</p>
+
+
+<p>© 2026 Little Blossoms Kindergarten. All Rights Reserved.</p>
+
+
+</footer>
+
+
+<a href="tel:+919876543210" class="call-btn">
+📞 Call Now
+</a>
+
+
+</body>
+</html>
+```
+
